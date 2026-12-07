@@ -1,0 +1,6 @@
+project: savantenvs/interpret
+target: cut
+
+cmds:
+  - cmd: /mayhem/fuzz_cut
+    libfuzzer: true

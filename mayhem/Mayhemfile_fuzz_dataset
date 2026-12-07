@@ -1,0 +1,6 @@
+project: savantenvs/interpret
+target: dataset
+
+cmds:
+  - cmd: /mayhem/fuzz_dataset
+    libfuzzer: true

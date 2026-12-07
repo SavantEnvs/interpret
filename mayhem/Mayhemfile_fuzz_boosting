@@ -1,0 +1,6 @@
+project: savantenvs/interpret
+target: boosting
+
+cmds:
+  - cmd: /mayhem/fuzz_boosting
+    libfuzzer: true

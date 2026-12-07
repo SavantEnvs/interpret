@@ -1,0 +1,6 @@
+project: savantenvs/interpret
+target: purify
+
+cmds:
+  - cmd: /mayhem/fuzz_purify
+    libfuzzer: true

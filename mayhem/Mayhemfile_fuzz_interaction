@@ -1,0 +1,6 @@
+project: savantenvs/interpret
+target: interaction
+
+cmds:
+  - cmd: /mayhem/fuzz_interaction
+    libfuzzer: true
